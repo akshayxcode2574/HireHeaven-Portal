@@ -1,0 +1,16 @@
+{
+  "name": "job-portal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+   "dev": "concurrently -n auth,utils,user,job,payment,frontend -c blue,green,yellow,magenta,cyan,red \"npm run dev --prefix services/auth\" \"npm run dev --prefix services/utils\" \"npm run dev --prefix services/user\" \"npm run dev --prefix services/job\" \"npm run dev --prefix services/payment\" \"npm run dev --prefix frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
